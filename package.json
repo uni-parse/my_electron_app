@@ -1,0 +1,24 @@
+{
+  "name": "my_electron_app",
+  "version": "1.0.0",
+  "description": "my first exe app",
+  "license": "ISC",
+  "author": "uni-parse",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "npm run build && electron ./dist/main.js",
+    "dev": "concurrently \"npm run watch\" \"cross-env NODE_ENV=development electron ./dist/main.js\""
+  },
+  "devDependencies": {
+    "@types/electron": "^1.4.38",
+    "@types/node": "^25.5.0",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "electron": "^41.0.2",
+    "nodemon": "^3.1.14",
+    "typescript": "^5.9.3"
+  }
+}
